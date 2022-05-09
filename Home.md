@@ -2,8 +2,8 @@
 On the right you can find the Index with the different tools that this package contains.
 
 **Here's a quick list too**:
-- Asset Add
-- Blendshape Transfer
+- [Asset Add](https://github.com/ThatOnePizza/VRCAssetAdd/wiki/Asset-Add)
+- [Blendshape Transfer](https://github.com/ThatOnePizza/VRCAssetAdd/wiki/Blendshape-Transfer)
 
 ***
 
