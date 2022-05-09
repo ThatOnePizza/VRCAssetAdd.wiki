@@ -1,7 +1,7 @@
-Welcome to the Wiki.  
+# VRCAssetAdd Wiki
 On the right you can find the Index with the different tools that this package contains.
 
-Here's a quick list too:
+**Here's a quick list too**:
 - Asset Add
 - Blendshape Transfer
 
