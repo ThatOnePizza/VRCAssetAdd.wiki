@@ -1,12 +1,7 @@
-**WIP**  
-**WIP**  
-**WIP**  
-**WIP**  
-**WIP**  
-**WIP**  
-**WIP**  
-**WIP**  
-**WIP**  
+**dev branch**   
+
+Execution of this is VERY expensive as I have to reconstruct the mapping between the original vertices and the ones on your model which could not match if you modified the model in blender by joining something.  
+It will take some minutes, and you will not be able to edit the scene or use Unity while this operation is running. It's not crashing it just takes a long time and scales horribly with the amount of vertices your mesh has. (I think its exponential. Sorry)
 
 ## Importing a Blendshape | Users
 You should have a .bst file
@@ -16,4 +11,4 @@ Drag and drop the mesh from your scene that you want to add the blendshape to, u
 
 ## Exporting a Blendshape | Creators
 Go to your top bar in Unity and click `VRCAssetAdd` then `Blendshape Transfer`.  
-Drag and drop the mesh from your scene to the Export Blendshape > Mesh menu, select the Blendshape you want to export from the dropdown menu and click Export, name it how you want and save! :D
+Drag and drop the mesh from your scene to the `Export Blendshape > Mesh` menu, select the Blendshape you want to export from the dropdown menu and click Export, name it how you want and save! :D
