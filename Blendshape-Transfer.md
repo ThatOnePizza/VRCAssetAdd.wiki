@@ -16,8 +16,8 @@ Drag and drop the mesh from your scene to the `Export Blendshape > Mesh` menu, s
 ## How do I check what scale my model is
 Click on the Mesh you want to check the scale for (not the parent object, you need to click the one with a Mesh Renderer)
 
-![Imgur](https://imgur.com/YiwLhDp)
+![Imgur](https://i.imgur.com/YiwLhDp.png)
 
 And then check the scale:
 
-![Imgur](https://imgur.com/3HWjTbq)
+![Imgur](https://i.imgur.com/3HWjTbq.png)
