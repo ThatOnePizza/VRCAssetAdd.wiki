@@ -12,3 +12,12 @@ Drag and drop the mesh from your scene that you want to add the blendshape to, u
 ## Exporting a Blendshape | Creators
 Go to your top bar in Unity and click `VRCAssetAdd` then `Blendshape Transfer`.  
 Drag and drop the mesh from your scene to the `Export Blendshape > Mesh` menu, select the Blendshape you want to export from the dropdown menu and click Export, name it how you want and save! :D
+
+## How do I check what scale my model is
+Click on the Mesh you want to check the scale for (not the parent object, you need to click the one with a Mesh Renderer)
+
+[Imgur](https://imgur.com/YiwLhDp)
+
+And then check the scale:
+
+[Imgur](https://imgur.com/3HWjTbq)
